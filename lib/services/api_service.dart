@@ -21,7 +21,7 @@ class ApiService extends GetxService {
         throw 'gabisa loadddd: Server returned code ${response.statusCode}';
       }
     } catch (e) {
-      throw 'Failed to fetch products: $e';
+      throw 'gabisa fetch ploduks: $e';
     }
   }
 
